@@ -39,9 +39,14 @@ ___
 ## 1.2. Tips 
 ___
 - 普通分类：获取相应关节点的坐标计算距离
-
-[基于kinect的人体动作识别系统](https://img-blog.csdn.net/20170930162524582?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvYmFvbGlucQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
-
+- 交互式？静态？
+- 多线程调用python，防止按钮以及整个窗体卡顿。
+- 注意文件的读写占用冲突。解决方案：多线程交互式执行。
+[Kinect 骨骼数据的提取]()
+[基于kinect的人体动作识别系统，普通方法 （if-if-else-else）](https://blog.csdn.net/baolinq/article/details/78143748)
+[pytorch手写数字识别，神经网络十分类问题](https://github.com/Elin24/learning_pyTorch_with_SherlockLiao/tree/master/Chapter_3)
+[C#程序调用cmd执行命令](http://www.cnblogs.com/babycool/p/3570648.html)
+[C#多线程编程](https://www.cnblogs.com/luxiaoxun/p/3280146.html)
 ## 1.3. 基于神经网络的分类
 loss1 | loss2(抛弃前20个)
 ---- | ---
