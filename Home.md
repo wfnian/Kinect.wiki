@@ -71,7 +71,9 @@ ___
 ## 1.5. 注意事项
 
 
-- 多线程调用很危险![attation](https://img.shields.io/badge/Attention-Serious-red.svg) 
-- 注意文件的绝对路径
+- 多线程调用很危险 ![attation](https://img.shields.io/badge/Attention-Serious-red.svg) 
+- 注意文件的绝对路径 
+- 关于python和c#的连接方法：
+
 ---
 ![url](https://qr.api.cli.im/qr?data=https%253A%252F%252Fgithub.com%252Fwfnian%252FKinect&level=H&transparent=false&bgcolor=%23ffffff&forecolor=%23000000&blockpixel=12&marginblock=1&logourl=http%3A&size=136&kid=cliim&key=6fc6080d5e7a26cb74bf361066319a3c)
