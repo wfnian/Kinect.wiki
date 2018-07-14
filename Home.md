@@ -57,9 +57,9 @@ loss1 | loss2(抛弃前20个)
 ### 1.3.2. 又出现奇迹了。
 ![玄学](https://github.com/wfnian/Kinect/blob/master/geez.png?raw=true)
 ### 1.3.3. 调整了学习率以及神经单元的层数
-learning rate | number of iterations
----- | ---
-![hh](https://github.com/wfnian/Kinect/blob/master/7-11-18-26.png?raw=true)|![hh](https://github.com/wfnian/Kinect/blob/master/7-11-18-30.png?raw=true)
+learning rate | number of iterations|network model
+---- | --- | ---
+![hh](https://github.com/wfnian/Kinect/blob/master/7-11-18-26.png?raw=true)|![hh](https://github.com/wfnian/Kinect/blob/master/7-11-18-30.png?raw=true) |![model](https://github.com/wfnian/Kinect/blob/master/network_model.png)
 
 ## 1.4. 接下来几日日程安排
 __时间__ | __任务__
