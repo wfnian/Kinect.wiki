@@ -83,3 +83,4 @@ ___
 
 ---
 ![url](https://qr.api.cli.im/qr?data=https%253A%252F%252Fgithub.com%252Fwfnian%252FKinect&level=H&transparent=false&bgcolor=%23ffffff&forecolor=%23000000&blockpixel=12&marginblock=1&logourl=http%3A&size=136&kid=cliim&key=6fc6080d5e7a26cb74bf361066319a3c)
+### 君不见高堂明镜悲白发，朝如青丝暮成雪。[为什么？](http://www.kugou.com/share/52rRddct9V2.html?id=52rRddct9V2#hash=02EEC83F8075843B48E88792B999BE75)
