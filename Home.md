@@ -1,11 +1,11 @@
 # Kinect应用-结合神经网络的姿势识别
 _Kinect for detecting postures of chinese kongfu..._
-## README/wiki索引  
+## README/Wiki索引  
 
 <!-- TOC -->
 
 - [Kinect应用-结合神经网络的姿势识别](#kinect应用-结合神经网络的姿势识别)
-    - [README/wiki索引](#readmewiki索引)
+    - [README/Wiki索引](#readmewiki索引)
     - [项目目录结构](#项目目录结构)
     - [1.1. 项目进度 ![Build Status](https://img.shields.io/badge/进度-Stagnation-lightgrey.svg)](#11-项目进度-build-statushttpsimgshieldsiobadge-stagnation-lightgreysvg)
     - [1.2. Tips](#12-tips)
